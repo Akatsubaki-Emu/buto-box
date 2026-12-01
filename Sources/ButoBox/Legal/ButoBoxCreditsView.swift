@@ -10,8 +10,13 @@ public struct ButoBoxFirstLaunchCreditsGate<Content: View>: View {
     public init(@ViewBuilder content: () -> Content) { self.content = content() }
     public var body: some View {
         Group {
-            if seen { content }
-            else { ButoBoxCreditsView(onContinue: { seen = true }) }
+            if seen {
+                content
+            } else {
+                NavigationStack {
+                    ButoBoxCreditsView(onContinue: { seen = true })
+                }
+            }
         }
     }
 }
