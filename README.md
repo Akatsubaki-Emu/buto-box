@@ -4,7 +4,7 @@
 
 Part of [Akatsubaki Emu](https://github.com/Akatsubaki-Emu/Akatsubaki-Emu).
 
-> **Development status:** early development. This repository currently contains documentation and branding assets only. It does not yet contain a working app, packager, runtime integration or release build. The workflow below is a roadmap, not implemented functionality.
+> **Development status:** early development. This repository currently contains documentation, branding assets, legal resources and an unconnected SwiftUI credits-screen scaffold. It does not yet contain an app entry point, Xcode project, runnable packager, runtime integration or release build. The workflow below is a roadmap, not implemented functionality.
 
 ## Planned workflow
 1. Install Butō Box on macOS.

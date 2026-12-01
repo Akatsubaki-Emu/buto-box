@@ -10,3 +10,7 @@ License: GPL-2.0-only
 Files: LICENSES/LicenseRef-AllRightsReserved.txt Resources/Legal/Licenses/LicenseRef-AllRightsReserved.txt icons/*
 Copyright: 2026 Akatsubaki-Emu Contributors
 License: LicenseRef-AllRightsReserved
+
+Files: .reuse/dep5
+Copyright: 2026 Akatsubaki-Emu Contributors
+License: GPL-2.0-only
