@@ -1,39 +1,35 @@
-# buto-box
-> An application that converts and repackages windows and Linux applications into iOS/IpadOS, TVOS and VisionOS applications
->
-> 
- # buto-box
+# Butō Box
 
-Packager that wraps Windows `.exe` binaries and game directories with the *Kenran Butō* runtime into standalone `.ipa` archives for iOS and tvOS.
+**Butō Box** is a planned desktop packager for wrapping Windows .exe binaries and game directories with the Kenran Butō runtime to produce app packages for Apple platforms.
 
- uses [Akatsubaki-Emu](https://github.com).
+Part of [Akatsubaki Emu](https://github.com/Akatsubaki-Emu/Akatsubaki-Emu).
 
-> **Note:** This project is currently in early development and not yet ready for building or general use.
+> **Development status:** early development. This repository currently contains documentation and branding assets only. It does not yet contain a working app, packager, runtime integration or release build. The workflow below is a roadmap, not implemented functionality.
 
-## Overview
-
-`buto-box` aims to automate bundling PC executables and their required runtime dependencies into self-contained, sideloadable iOS and tvOS app packages.
-
-### Planned Workflow
-
-1. install butō box on Mac
-2. import .EXE to butō box
-3. select properties
-4. distribute the .ipa artifact
-## Target Requirements
-
-- iOS / iPadOS 17.4+ or tvOS 17.4+
-- Compatible JIT enabler or debugger attachment (e.g., StikDebug, SideStore, or Xcode)
+## Planned workflow
+1. Install Butō Box on macOS.
+2. Import a Windows executable or game directory.
+3. Review detected dependencies and configure app properties.
+4. Select target platform, signing and runtime options.
+5. Build and export the app package.
 
 ## Roadmap
-
-- [ ] Base `.ipa` stub injection and `Info.plist` patching
-- [ ] Single `.exe` and full game directory packaging
-- [ ] Static `.dll` dependency scan
+- [ ] Native macOS app shell and first-launch onboarding
+- [ ] Permanent Credits & Licenses page in Settings
+- [ ] Base app-stub injection and Info.plist patching
+- [ ] Single .exe and full game-directory packaging
+- [ ] Static .dll dependency scan
 - [ ] Per-bundle controller mapping and environment profiles
-- [ ] Optional `ldid` / provisioning profile signing
+- [ ] Optional signing and provisioning integration
+- [ ] Reproducible package validation and corresponding-source publication
+
+## Credits and licences
+- [Third-party notices and reference-only acknowledgements](THIRD_PARTY_NOTICES.md)
+- [GPL-2.0-only licence](LICENSES/GPL-2.0-only.txt)
+- [Reserved branding notice](LICENSES/LicenseRef-AllRightsReserved.txt)
+- [First-launch and Settings UI integration guide](docs/CREDITS_AND_LICENSES_UI.md)
+
+Original project software is GPL-2.0-only. The Akatsubaki Emu and Butō Box names and repository icons/artwork are reserved and are not GPL-licensed. GPLv2 permits commercial distribution subject to its copyleft obligations; the separate branding notice protects reserved names and artwork.
 
 ## License
-
-See `LICENSE`.
-
+See [LICENSE](LICENSE) and [.reuse/dep5](.reuse/dep5).

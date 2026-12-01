@@ -1,0 +1,12 @@
+# REUSE metadata for Butō Box.
+Files: README.md docs/*.md Sources/ButoBox/Legal/*.swift scripts/*.sh
+Copyright: 2026 Akatsubaki-Emu Contributors
+License: GPL-2.0-only
+
+Files: LICENSE LICENSES/GPL-2.0-only.txt Resources/Legal/LICENSE Resources/Legal/Licenses/GPL-2.0-only.txt THIRD_PARTY_NOTICES.md Resources/Legal/THIRD_PARTY_NOTICES.md
+Copyright: 2026 Akatsubaki-Emu Contributors
+License: GPL-2.0-only
+
+Files: LICENSES/LicenseRef-AllRightsReserved.txt Resources/Legal/Licenses/LicenseRef-AllRightsReserved.txt icons/*
+Copyright: 2026 Akatsubaki-Emu Contributors
+License: LicenseRef-AllRightsReserved

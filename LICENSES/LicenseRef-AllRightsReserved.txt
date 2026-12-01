@@ -1,0 +1,10 @@
+SPDX-License-Identifier: LicenseRef-AllRightsReserved
+SPDX-FileCopyrightText: 2026 Akatsubaki-Emu Contributors
+
+Copyright (c) 2026 Akatsubaki-Emu Contributors. All rights reserved.
+
+This notice applies to the "Akatsubaki Emu", "Butō Box" and "buto-box" names and the Butō Box icon archive and artwork in icons/.
+
+No permission is granted to use, reproduce, adapt, publish, distribute, sublicense or commercially exploit these brand assets, or to use the reserved names or confusingly similar branding to identify a modified or derivative product. Separate written permission is required for use beyond rights that cannot lawfully be restricted.
+
+This notice applies only to the identified brand assets and marks. It does not limit GPL rights to modify and redistribute the separately licensed software, provided redistributed software does not use the reserved names or brand assets without permission.
